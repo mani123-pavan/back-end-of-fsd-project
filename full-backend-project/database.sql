@@ -1,0 +1,18 @@
+
+CREATE DATABASE webinar_db;
+
+USE webinar_db;
+
+CREATE TABLE user(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+email VARCHAR(100),
+password VARCHAR(100)
+);
+
+CREATE TABLE webinar(
+id INT AUTO_INCREMENT PRIMARY KEY,
+title VARCHAR(200),
+date VARCHAR(50),
+description TEXT
+);
